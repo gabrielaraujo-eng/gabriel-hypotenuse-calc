@@ -3,6 +3,7 @@
 
 
 Aplicação web interativa para calcular a hipotenusa de um triângulo retângulo usando uma fórmula personalizada, com opção de cálculo automático ou entrada manual do coeficiente.
+
 ![Top Language](https://img.shields.io/github/languages/top/gabrielaraujo-eng/gabriel-hypotenuse-calc)
 ![Languages Count](https://img.shields.io/github/languages/count/gabrielaraujo-eng/gabriel-hypotenuse-calc)
 ![Code Size](https://img.shields.io/github/languages/code-size/gabrielaraujo-eng/gabriel-hypotenuse-calc)
