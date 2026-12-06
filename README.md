@@ -1,6 +1,7 @@
 # Calculadora de Hipotenusa
 
 Aplicação web interativa para calcular a hipotenusa de um triângulo retângulo usando uma fórmula personalizada, com opção de cálculo automático ou entrada manual do coeficiente.
+![Repository Size](https://img.shields.io/github/repo-size/gabrielaraujo-eng/gabriel-hypotenuse-calc)
 
 ## Tecnologias
 
