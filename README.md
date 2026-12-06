@@ -12,10 +12,6 @@ Aplicação web interativa para calcular a hipotenusa de um triângulo retângul
 - CSS3 responsivo
 - JavaScript nativo (sem framework ou transpilação)
 
-## Executar localmente
-
-Clone o repositório e abra `index.html` no navegador. Não é necessário instalar dependências nem compilar arquivos.
-
 ## GitHub Pages
 
 O GitHub Pages publica diretamente os arquivos estáticos da raiz da branch `main`. Cada atualização nessa branch fica disponível após a publicação do Pages.
